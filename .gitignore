@@ -6,7 +6,6 @@ project.properties
 .project
 .settings*
 .idea
-.vscode
 .eslintcache
 *.sublime-project
 *.sublime-workspace
@@ -82,3 +81,4 @@ i18n/languages/woocommerce.pot
 # Build
 build/
 woocommerce.zip
+config.bat
