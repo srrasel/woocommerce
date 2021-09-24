@@ -28,7 +28,7 @@
   "scripts": {
     "clean": "rm -rf ./dist ./tsconfig.tsbuildinfo",
     "compile": "tsc -b",
-    "build": "npm run clean && npm run compile",
+    "build": "node init && npm run clean && npm run compile",
     "prepare": "npm run build",
     "lint": "eslint src",
     "test": "jest"
